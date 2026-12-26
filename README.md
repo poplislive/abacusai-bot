@@ -157,6 +157,44 @@ The full environment and packaging commands are in [Build from source](docs/gett
 
 AbacusAI Bot builds on [pi](https://github.com/badlogic/pi-mono), [codingagent-lite](https://github.com/mariozechner/codingagent-lite), and [scrcpy](https://github.com/Genymobile/scrcpy).
 
+## Project structure
+
+<!-- readme-monitor:start:project-structure hash=b2e5ad1a7bb3 -->
+Top-level layout of the default branch:
+
+```text
+.github/
+apps/
+docs/
+packages/
+patches/
+scripts/
+CHANGELOG.md
+CODE_OF_CONDUCT.md
+CONTRIBUTING.md
+knip.json
+lefthook.yml
+LICENSE
+oxfmt.config.ts
+oxlint.config.ts
+package.json
+pnpm-lock.yaml
+pnpm-workspace.yaml
+README.md
+SECURITY.md
+SUPPORT.md
+tsconfig.json
+tsconfig.tools.json
+turbo.json
+```
+<!-- readme-monitor:end:project-structure -->
+
+## Recent changes
+
+<!-- readme-monitor:start:recent-changes hash=ca8d92181625 -->
+No releases have been published yet. See the [commit history](https://github.com/poplislive/abacusai-bot/commits/main) for changes.
+<!-- readme-monitor:end:recent-changes -->
+
 ## License
 
 [MIT](LICENSE)
